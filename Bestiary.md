@@ -18,22 +18,22 @@
 
 ## Body plans
 
-| Example | Body plan | Species | Movement | Attack styles it can roll |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Body plan | Species | Movement | Attack styles it can roll |
 |---|---|---|---|---|
-| <img src="images/mobs/10000.png" width="64" height="64" alt="Amber Stalker" loading="lazy"> | Biped | 144 | Walk | Melee, Ranged |
-| <img src="images/mobs/10008.png" width="64" height="64" alt="Amber Hound" loading="lazy"> | Quadruped | 144 | Walk | Melee |
-| <img src="images/mobs/10016.png" width="64" height="64" alt="Amber Crawler" loading="lazy"> | Spider | 144 | Walk | Melee |
-| <img src="images/mobs/10024.png" width="64" height="64" alt="Amber Serpent" loading="lazy"> | Serpent | 144 | Walk | Melee, Ranged |
-| <img src="images/mobs/10032.png" width="64" height="64" alt="Amber Jelly" loading="lazy"> | Floater | 144 | Float | Ranged, Spread |
-| <img src="images/mobs/10040.png" width="64" height="64" alt="Amber Kestrel" loading="lazy"> | Flyer | 144 | Fly | Charge, Ranged |
-| <img src="images/mobs/10048.png" width="64" height="64" alt="Amber Ooze" loading="lazy"> | Slime | 72 | Hop | Melee, Explode |
-| <img src="images/mobs/10056.png" width="64" height="64" alt="Amber Golem" loading="lazy"> | Golem | 72 | Walk | Melee, Lob |
-| <img src="images/mobs/10064.png" width="64" height="64" alt="Amber Beetle" loading="lazy"> | Beetle | 72 | Walk | Melee, Charge |
-| <img src="images/mobs/10072.png" width="64" height="64" alt="Amber Hopper" loading="lazy"> | Hopper | 72 | Hop | Leap |
-| <img src="images/mobs/10080.png" width="64" height="64" alt="Amber Treant" loading="lazy"> | Treant | 72 | Walk | Melee, Summon |
-| <img src="images/mobs/10088.png" width="64" height="64" alt="Amber Wisp" loading="lazy"> | Wisp | 72 | Float | Ranged, Spread, Aura |
-| <img src="images/mobs/10096.png" width="64" height="64" alt="Amber Crab" loading="lazy"> | Crab | 72 | Walk | Melee, Charge |
-| <img src="images/mobs/10104.png" width="64" height="64" alt="Amber Drake" loading="lazy"> | Drake | 72 | Walk | Charge, Spread |
+| <a href="images/mobs/10000.png"><img src="images/mobs/10000.png" width="64" height="64" alt="Amber Stalker"></a> | Biped | 144 | Walk | Melee, Ranged |
+| <a href="images/mobs/10008.png"><img src="images/mobs/10008.png" width="64" height="64" alt="Amber Hound"></a> | Quadruped | 144 | Walk | Melee |
+| <a href="images/mobs/10016.png"><img src="images/mobs/10016.png" width="64" height="64" alt="Amber Crawler"></a> | Spider | 144 | Walk | Melee |
+| <a href="images/mobs/10024.png"><img src="images/mobs/10024.png" width="64" height="64" alt="Amber Serpent"></a> | Serpent | 144 | Walk | Melee, Ranged |
+| <a href="images/mobs/10032.png"><img src="images/mobs/10032.png" width="64" height="64" alt="Amber Jelly"></a> | Floater | 144 | Float | Ranged, Spread |
+| <a href="images/mobs/10040.png"><img src="images/mobs/10040.png" width="64" height="64" alt="Amber Kestrel"></a> | Flyer | 144 | Fly | Charge, Ranged |
+| <a href="images/mobs/10048.png"><img src="images/mobs/10048.png" width="64" height="64" alt="Amber Ooze"></a> | Slime | 72 | Hop | Melee, Explode |
+| <a href="images/mobs/10056.png"><img src="images/mobs/10056.png" width="64" height="64" alt="Amber Golem"></a> | Golem | 72 | Walk | Melee, Lob |
+| <a href="images/mobs/10064.png"><img src="images/mobs/10064.png" width="64" height="64" alt="Amber Beetle"></a> | Beetle | 72 | Walk | Melee, Charge |
+| <a href="images/mobs/10072.png"><img src="images/mobs/10072.png" width="64" height="64" alt="Amber Hopper"></a> | Hopper | 72 | Hop | Leap |
+| <a href="images/mobs/10080.png"><img src="images/mobs/10080.png" width="64" height="64" alt="Amber Treant"></a> | Treant | 72 | Walk | Melee, Summon |
+| <a href="images/mobs/10088.png"><img src="images/mobs/10088.png" width="64" height="64" alt="Amber Wisp"></a> | Wisp | 72 | Float | Ranged, Spread, Aura |
+| <a href="images/mobs/10096.png"><img src="images/mobs/10096.png" width="64" height="64" alt="Amber Crab"></a> | Crab | 72 | Walk | Melee, Charge |
+| <a href="images/mobs/10104.png"><img src="images/mobs/10104.png" width="64" height="64" alt="Amber Drake"></a> | Drake | 72 | Walk | Charge, Spread |
 
 ## How a species is built
 

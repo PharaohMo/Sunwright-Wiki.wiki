@@ -4,17 +4,17 @@ People you can talk to with a right-click. Ori and the eight story contacts are 
 
 ## Story characters
 
-|  | Name | Title | Where | Role |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Title | Where | Role |
 |---|---|---|---|---|
-| <img src="images/npcs/1.png" width="64" height="64" alt="Ori" loading="lazy"> | [Ori](#ori-vault-construct) | Vault Construct | Starts in the vault and follows you between worlds | Companion |
-| <img src="images/npcs/101.png" width="64" height="64" alt="Sevrin Tamm" loading="lazy"> | [Sevrin Tamm](#sevrin-tamm-lamp-wardens-apprentice) | Lamp-Warden's Apprentice | Arrival platform on The Underlight | Contact |
-| <img src="images/npcs/102.png" width="64" height="64" alt="Dorra Ashgrave" loading="lazy"> | [Dorra Ashgrave](#dorra-ashgrave-foundry-exile) | Foundry Exile | Arrival platform on Cindral | Contact |
-| <img src="images/npcs/103.png" width="64" height="64" alt="Pell of the Long Watch" loading="lazy"> | [Pell of the Long Watch](#pell-of-the-long-watch-ice-archivist) | Ice Archivist | Arrival platform on Glacis | Contact |
-| <img src="images/npcs/104.png" width="64" height="64" alt="Yarrow Nine" loading="lazy"> | [Yarrow Nine](#yarrow-nine-failed-gardener) | Failed Gardener | Arrival platform on Thornmere | Contact |
-| <img src="images/npcs/105.png" width="64" height="64" alt="Tycho Vane" loading="lazy"> | [Tycho Vane](#tycho-vane-last-observer) | Last Observer | Arrival platform on Vael | Contact |
-| <img src="images/npcs/106.png" width="64" height="64" alt="Wren Halloway" loading="lazy"> | [Wren Halloway](#wren-halloway-skyport-harbormaster) | Skyport Harbormaster | Arrival platform on Aetherreach | Contact |
-| <img src="images/npcs/107.png" width="64" height="64" alt="???" loading="lazy"> | [???](#-a-voice-in-the-hollow) | A Voice in the Hollow | Arrival platform on The Hollow | Contact |
-| <img src="images/npcs/108.png" width="64" height="64" alt="Aster" loading="lazy"> | [Aster](#aster-oris-sibling) | Ori's Sibling | Arrival platform on Solace Heart | Contact |
+| <a href="images/npcs/1.png"><img src="images/npcs/1.png" width="64" height="64" alt="Ori"></a> | [Ori](#ori-vault-construct) | Vault Construct | Starts in the vault and follows you between worlds | Companion |
+| <a href="images/npcs/101.png"><img src="images/npcs/101.png" width="64" height="64" alt="Sevrin Tamm"></a> | [Sevrin Tamm](#sevrin-tamm-lamp-wardens-apprentice) | Lamp-Warden's Apprentice | Arrival platform on The Underlight | Contact |
+| <a href="images/npcs/102.png"><img src="images/npcs/102.png" width="64" height="64" alt="Dorra Ashgrave"></a> | [Dorra Ashgrave](#dorra-ashgrave-foundry-exile) | Foundry Exile | Arrival platform on Cindral | Contact |
+| <a href="images/npcs/103.png"><img src="images/npcs/103.png" width="64" height="64" alt="Pell of the Long Watch"></a> | [Pell of the Long Watch](#pell-of-the-long-watch-ice-archivist) | Ice Archivist | Arrival platform on Glacis | Contact |
+| <a href="images/npcs/104.png"><img src="images/npcs/104.png" width="64" height="64" alt="Yarrow Nine"></a> | [Yarrow Nine](#yarrow-nine-failed-gardener) | Failed Gardener | Arrival platform on Thornmere | Contact |
+| <a href="images/npcs/105.png"><img src="images/npcs/105.png" width="64" height="64" alt="Tycho Vane"></a> | [Tycho Vane](#tycho-vane-last-observer) | Last Observer | Arrival platform on Vael | Contact |
+| <a href="images/npcs/106.png"><img src="images/npcs/106.png" width="64" height="64" alt="Wren Halloway"></a> | [Wren Halloway](#wren-halloway-skyport-harbormaster) | Skyport Harbormaster | Arrival platform on Aetherreach | Contact |
+| <a href="images/npcs/107.png"><img src="images/npcs/107.png" width="64" height="64" alt="???"></a> | [???](#-a-voice-in-the-hollow) | A Voice in the Hollow | Arrival platform on The Hollow | Contact |
+| <a href="images/npcs/108.png"><img src="images/npcs/108.png" width="64" height="64" alt="Aster"></a> | [Aster](#aster-oris-sibling) | Ori's Sibling | Arrival platform on Solace Heart | Contact |
 
 ### Ori Vault Construct
 
@@ -148,15 +148,15 @@ Outposts hold 2 to 4 generated residents. Each one's name, role, lines, outfit a
 
 Ten examples of what the generator makes for Aurelle. Real outposts derive their ids from their location, so you may not meet these exact people.
 
-|  | Name | Role | A line they might say |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Name | Role | A line they might say |
 |---|---|---|---|
-| <img src="images/npcs/5484158225.png" width="64" height="64" alt="Elm Crowther" loading="lazy"> | Elm Crowther | Quartermaster | Rations and spare parts. Sign here. Just kidding, nobody's counting anymore. |
-| <img src="images/npcs/5239516087.png" width="64" height="64" alt="Hale Dunmere" loading="lazy"> | Hale Dunmere | Quartermaster | Rations and spare parts. Sign here. Just kidding, nobody's counting anymore. |
-| <img src="images/npcs/5779521677.png" width="64" height="64" alt="Ana Greaves" loading="lazy"> | Ana Greaves | Pilgrim | I'm walking to the Heart. Yes, I know how far it is. |
-| <img src="images/npcs/5473426475.png" width="64" height="64" alt="Wynn Copperline" loading="lazy"> | Wynn Copperline | Trader | Motes up front. I'm sure you understand. |
-| <img src="images/npcs/4535407867.png" width="64" height="64" alt="Rhea Underhill" loading="lazy"> | Rhea Underhill | Pilgrim | I'm walking to the Heart. Yes, I know how far it is. |
-| <img src="images/npcs/4808781920.png" width="64" height="64" alt="Bex Lamplight" loading="lazy"> | Bex Lamplight | Scholar | Did you know the Wrights had no word for 'enough'? |
-| <img src="images/npcs/6387755073.png" width="64" height="64" alt="Eda Greaves" loading="lazy"> | Eda Greaves | Pilgrim | I'm walking to the Heart. Yes, I know how far it is. |
-| <img src="images/npcs/5672527956.png" width="64" height="64" alt="Sorrel Fenwick" loading="lazy"> | Sorrel Fenwick | Herbalist | Everything that grows has a trait. Everything that has a trait has a use. |
-| <img src="images/npcs/6310989073.png" width="64" height="64" alt="Fyr Lamplight" loading="lazy"> | Fyr Lamplight | Trader | Motes up front. I'm sure you understand. |
-| <img src="images/npcs/5600144221.png" width="64" height="64" alt="Vex Hollowell" loading="lazy"> | Vex Hollowell | Tinkerer | Your Flux conduit is on backwards. No, the other way. Just joking! |
+| <a href="images/npcs/5484158225.png"><img src="images/npcs/5484158225.png" width="64" height="64" alt="Elm Crowther"></a> | Elm Crowther | Quartermaster | Rations and spare parts. Sign here. Just kidding, nobody's counting anymore. |
+| <a href="images/npcs/5239516087.png"><img src="images/npcs/5239516087.png" width="64" height="64" alt="Hale Dunmere"></a> | Hale Dunmere | Quartermaster | Rations and spare parts. Sign here. Just kidding, nobody's counting anymore. |
+| <a href="images/npcs/5779521677.png"><img src="images/npcs/5779521677.png" width="64" height="64" alt="Ana Greaves"></a> | Ana Greaves | Pilgrim | I'm walking to the Heart. Yes, I know how far it is. |
+| <a href="images/npcs/5473426475.png"><img src="images/npcs/5473426475.png" width="64" height="64" alt="Wynn Copperline"></a> | Wynn Copperline | Trader | Motes up front. I'm sure you understand. |
+| <a href="images/npcs/4535407867.png"><img src="images/npcs/4535407867.png" width="64" height="64" alt="Rhea Underhill"></a> | Rhea Underhill | Pilgrim | I'm walking to the Heart. Yes, I know how far it is. |
+| <a href="images/npcs/4808781920.png"><img src="images/npcs/4808781920.png" width="64" height="64" alt="Bex Lamplight"></a> | Bex Lamplight | Scholar | Did you know the Wrights had no word for 'enough'? |
+| <a href="images/npcs/6387755073.png"><img src="images/npcs/6387755073.png" width="64" height="64" alt="Eda Greaves"></a> | Eda Greaves | Pilgrim | I'm walking to the Heart. Yes, I know how far it is. |
+| <a href="images/npcs/5672527956.png"><img src="images/npcs/5672527956.png" width="64" height="64" alt="Sorrel Fenwick"></a> | Sorrel Fenwick | Herbalist | Everything that grows has a trait. Everything that has a trait has a use. |
+| <a href="images/npcs/6310989073.png"><img src="images/npcs/6310989073.png" width="64" height="64" alt="Fyr Lamplight"></a> | Fyr Lamplight | Trader | Motes up front. I'm sure you understand. |
+| <a href="images/npcs/5600144221.png"><img src="images/npcs/5600144221.png" width="64" height="64" alt="Vex Hollowell"></a> | Vex Hollowell | Tinkerer | Your Flux conduit is on backwards. No, the other way. Just joking! |

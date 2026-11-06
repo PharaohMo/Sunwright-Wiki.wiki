@@ -8,7 +8,7 @@ A free-to-play voxel game about saving a dying star. Travel across nine strange 
 
 ## Browse everything
 
-| | Pictures of | How many |
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Pictures of | How many |
 |---|---|---|
 | <img src="images/mobs/30004.png" width="64" height="64" alt="A mob"> | [Mobs](Bestiary) | 1,440 species across 9 worlds |
 | <img src="images/bosses/1000.png" width="64" height="64" alt="A boss"> | [Bosses](Bosses) | 369: 9 hand-written Wardens and 360 generated |

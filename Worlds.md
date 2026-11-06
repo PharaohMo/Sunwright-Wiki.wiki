@@ -20,7 +20,7 @@ The `#` column is the id used by the `/tp` command. Gravity 1 is normal. See [Tr
 
 ## Aurelle
 
-<img src="images/worlds/0.png" width="800" height="450" alt="Aurelle in the game" loading="lazy">
+<img src="images/worlds/0.png" width="800" height="450" alt="Aurelle in the game">
 
 *A warm garden world under an amber, failing sun.*
 
@@ -66,7 +66,7 @@ Slatestone, Broken Slatestone, Slatestone Bricks, Polished Slatestone, Slateston
 
 ## The Underlight
 
-<img src="images/worlds/1.png" width="800" height="450" alt="The Underlight in the game" loading="lazy">
+<img src="images/worlds/1.png" width="800" height="450" alt="The Underlight in the game">
 
 *A luminous cavern-dimension, folded beneath Aurelle's crust.*
 
@@ -109,7 +109,7 @@ Gloomstone, Broken Gloomstone, Gloomstone Bricks, Polished Gloomstone, Gloomston
 
 ## Cindral
 
-<img src="images/worlds/2.png" width="800" height="450" alt="Cindral in the game" loading="lazy">
+<img src="images/worlds/2.png" width="800" height="450" alt="Cindral in the game">
 
 *A cracked world of basalt and magma, closest to the dying star.*
 
@@ -151,7 +151,7 @@ Basaltine, Broken Basaltine, Basaltine Bricks, Polished Basaltine, Basaltine Lum
 
 ## Glacis
 
-<img src="images/worlds/3.png" width="800" height="450" alt="Glacis in the game" loading="lazy">
+<img src="images/worlds/3.png" width="800" height="450" alt="Glacis in the game">
 
 *A frozen outer world where the sun is only a bright star.*
 
@@ -193,7 +193,7 @@ Rimestone, Broken Rimestone, Rimestone Bricks, Polished Rimestone, Rimestone Lum
 
 ## Thornmere
 
-<img src="images/worlds/4.png" width="800" height="450" alt="Thornmere in the game" loading="lazy">
+<img src="images/worlds/4.png" width="800" height="450" alt="Thornmere in the game">
 
 *A choking fungal jungle that has begun to think.*
 
@@ -235,7 +235,7 @@ Mirestone, Broken Mirestone, Mirestone Bricks, Polished Mirestone, Mirestone Lum
 
 ## Vael
 
-<img src="images/worlds/5.png" width="800" height="450" alt="Vael in the game" loading="lazy">
+<img src="images/worlds/5.png" width="800" height="450" alt="Vael in the game">
 
 *Aurelle's pale, airless moon, covered in crystal forests.*
 
@@ -276,7 +276,7 @@ Moonrock, Broken Moonrock, Moonrock Bricks, Polished Moonrock, Moonrock Lumen, R
 
 ## Aetherreach
 
-<img src="images/worlds/6.png" width="800" height="450" alt="Aetherreach in the game" loading="lazy">
+<img src="images/worlds/6.png" width="800" height="450" alt="Aetherreach in the game">
 
 *A dimension of sky without ground, stitched together with old magic.*
 
@@ -318,7 +318,7 @@ Cloudstone, Broken Cloudstone, Cloudstone Bricks, Polished Cloudstone, Cloudston
 
 ## The Hollow
 
-<img src="images/worlds/7.png" width="800" height="450" alt="The Hollow in the game" loading="lazy">
+<img src="images/worlds/7.png" width="800" height="450" alt="The Hollow in the game">
 
 *The dark between worlds, where what the star has lost has gone.*
 
@@ -358,7 +358,7 @@ Nullrock, Broken Nullrock, Nullrock Bricks, Polished Nullrock, Nullrock Lumen, R
 
 ## Solace Heart
 
-<img src="images/worlds/8.png" width="800" height="450" alt="Solace Heart in the game" loading="lazy">
+<img src="images/worlds/8.png" width="800" height="450" alt="Solace Heart in the game">
 
 *The Wrights' last forge, wrapped around the dying star itself.*
 
@@ -398,7 +398,7 @@ Coronal Rock, Broken Coronal Rock, Coronal Rock Bricks, Polished Coronal Rock, C
 
 ## Rim worlds
 
-<img src="images/worlds/100.png" width="800" height="450" alt="Belmios, the first Rim world, in the game" loading="lazy">
+<img src="images/worlds/100.png" width="800" height="450" alt="Belmios, the first Rim world, in the game">
 
 Finishing the last story quest (`c9_final`) adds Rim worlds to the Star Chart. A Rim world takes its blocks, biomes, ores and hazard from one story world, then gets new noise, sky colors, gravity, day length and a name.
 
