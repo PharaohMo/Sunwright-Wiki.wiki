@@ -2,6 +2,8 @@
 
 **Flux** is the power that runs most machines. Build a generator, connect it with Flux Conduit, and everything on that network shares the power. How to build each machine is on [Formulas](Formulas), and what each one makes is on [Recipes](Recipes).
 
+More machines are listed on [Machines](Blocks-Machines) and [Logistics](Blocks-Logistics), and every recipe is on [Recipes](Recipes).
+
 ## Flux networks
 
 - A network is everything joined by **Flux Conduit** or by machines touching each other. Machines pass power along directly, so they don't need a conduit between them.

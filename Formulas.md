@@ -6,7 +6,7 @@
 
 ## Categories
 
-[Armor (36)](#armor) · [Combat (1)](#combat) · [Endgame (1)](#endgame) · [Food (3)](#food) · [Lattice (12)](#lattice) · [Magic (7)](#magic) · [Material (6)](#material) · [Relics (8)](#relics) · [Tech (13)](#tech) · [Tools (72)](#tools) · [Travel (1)](#travel)
+[Armor (36)](#armor) · [Combat (1)](#combat) · [Endgame (1)](#endgame) · [Food (3)](#food) · [Lattice (12)](#lattice) · [Logistics (10)](#logistics) · [Magic (7)](#magic) · [Material (6)](#material) · [Relics (8)](#relics) · [Tech (44)](#tech) · [Tools (72)](#tools) · [Travel (1)](#travel)
 
 ## Armor
 
@@ -86,6 +86,21 @@
 | Memory Cell Mk IV | `cell_64k` | 2 Memory Cell Mk III, 1 Stellar Logic Wafer | 2 Memory Cell Mk III, 1 Stellar Logic Wafer, 2 Lunarite | Flux 10 to 22, Void 1 to 3, Aether 15 to 33, Mass 1 to 2 | 6 | 53 (212) | [Moonsilver](Quests#moonsilver-c6_moonsilver) |
 | Memory Cell Mk V | `cell_256k` | 2 Memory Cell Mk IV, 2 Riftshard | 2 Memory Cell Mk IV, 2 Stellar Logic Wafer, 2 Riftshard | Flux 16 to 36, Void 13 to 27, Aether 9 to 19, Mass 1 to 3 | 7 | 61 (244) | [Nullite](Quests#nullite-c8_nullite) |
 
+## Logistics
+
+| Makes | Formula id | Core | Textbook mix | Zones | Tier | XP (first time) | Unlocked by |
+|---|---|---|---|---|---|---|---|
+| Item Chute | `mover_down` | 3 Iron Ingot, 1 Copper Filament | 3 Iron Ingot, 1 Copper Filament | Heat 1 to 5, Flux 1 to 3, Mass 8 to 18 | 1 | 13 (52) | [Flux](Quests#flux-c1_dynamo) |
+| Side Chute | `mover_side` | 3 Iron Ingot, 2 Copper Filament | 3 Iron Ingot, 2 Copper Filament | Heat 1 to 5, Flux 2 to 6, Mass 9 to 19 | 1 | 13 (52) | [Flux](Quests#flux-c1_dynamo) |
+| Sprinkler | `sprinkler` | 4 Copper Ingot, 1 Vitrine | 4 Copper Ingot, 1 Vitrine | Heat 1 to 2, Flux 7 to 17, Mass 5 to 13 | 1 | 13 (52) | No quest needed |
+| Dispenser | `dispenser` | 3 Iron Ingot, 1 Stowage Crate, 1 Copper Filament | 3 Iron Ingot, 1 Stowage Crate, 1 Copper Filament | Heat 1 to 5, Flux 1 to 3, Growth 1 to 5, Mass 9 to 21 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Grow Lamp | `grow_lamp` | 2 Iron Ingot, 2 Vitrine, 1 Aethercite | 2 Iron Ingot, 2 Vitrine, 1 Aethercite | Heat 2 to 6, Aether 3 to 7, Mass 6 to 14 | 2 | 21 (84) | [First Light](Quests#first-light-c2_first_light) |
+| Harvester | `harvester` | 4 Iron Ingot, 1 Basic Logic Wafer, 1 Iron Blade | 4 Iron Ingot, 1 Basic Logic Wafer, 1 Iron Blade | Heat 2 to 6, Flux 2 to 6, Mass 13 to 29 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Sorting Gate | `sorter` | 1 Side Chute, 1 Basic Logic Wafer | 1 Side Chute, 1 Basic Logic Wafer | Flux 3 to 9, Mass 2 to 6 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Vacuum Collector | `collector` | 4 Iron Ingot, 2 Spark, 1 Stowage Crate | 4 Iron Ingot, 2 Spark, 1 Stowage Crate | Heat 2 to 6, Flux 3 to 9, Growth 1 to 5, Mass 11 to 25 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Void Bin | `void_bin` | 2 Iron Ingot, 1 Voidscale | 2 Iron Ingot, 1 Voidscale | Heat 1 to 3, Void 3 to 7, Mass 5 to 11 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Drill Head | `drill_head` | 6 Iron Ingot, 1 Advanced Logic Wafer, 1 Iron Pickaxe | 6 Iron Ingot, 1 Advanced Logic Wafer, 1 Iron Pickaxe | Heat 3 to 9, Flux 4 to 10, Aether 1 to 2, Mass 18 to 40 | 3 | 29 (116) | [Let the Machines Do It](Quests#let-the-machines-do-it-c3_automation) |
+
 ## Magic
 
 | Makes | Formula id | Core | Textbook mix | Zones | Tier | XP (first time) | Unlocked by |
@@ -126,19 +141,50 @@
 
 | Makes | Formula id | Core | Textbook mix | Zones | Tier | XP (first time) | Unlocked by |
 |---|---|---|---|---|---|---|---|
+| Compost Bin | `compost_bin` | 6 Amberwood Planks, 2 Plant Fiber | 6 Amberwood Planks, 2 Plant Fiber | Growth 5 to 11, Mass 3 to 9 | 0 | 5 (20) | No quest needed |
+| Hearth Oven | `hearth_oven` | 6 Slatestone Bricks, 2 Coalstone | 6 Slatestone Bricks, 2 Coalstone | Heat 3 to 9, Mass 9 to 19 | 0 | 5 (20) | No quest needed |
 | 8 Flux Conduit | `flux_cable` | 2 Copper Filament | 2 Copper Filament, 2 Plant Fiber | Flux 2 to 6, Growth 1 to 3, Mass 1 to 3 | 1 | 13 (52) | [Flux](Quests#flux-c1_dynamo) |
+| Loom | `loom` | 4 Amberwood Planks, 2 Copper Ingot, 1 Copper Filament | 4 Amberwood Planks, 2 Copper Ingot, 1 Copper Filament | Flux 5 to 11, Growth 2 to 6, Mass 5 to 13 | 1 | 13 (52) | No quest needed |
 | Alloy Press | `alloy_press` | 4 Bronze Ingot, 1 Basic Logic Wafer | 4 Bronze Ingot, 1 Basic Logic Wafer, 2 Iron Ingot | Heat 1 to 3, Flux 7 to 17, Mass 13 to 29 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
 | Arc Smelter | `smelter` | 4 Iron Ingot, 1 Basic Logic Wafer | 4 Iron Ingot, 1 Basic Logic Wafer, 2 Coalstone | Heat 6 to 14, Flux 2 to 6, Mass 12 to 26 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
 | 2 Basic Logic Wafer | `circuit_basic` | 2 Copper Filament, 1 Quartzine | 2 Copper Filament, 1 Quartzine | Flux 3 to 7, Aether 1 to 3, Mass 1 to 5 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Biomass Burner | `bio_burner` | 3 Iron Ingot, 2 Copper Filament, 6 Plant Fiber | 3 Iron Ingot, 2 Copper Filament, 6 Plant Fiber | Heat 1 to 5, Flux 2 to 6, Growth 3 to 9, Mass 9 to 19 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
 | Combustion Dynamo | `generator` | 3 Iron Ingot, 2 Copper Filament | 3 Iron Ingot, 2 Copper Filament, 2 Coalstone | Heat 5 to 13, Flux 2 to 6, Mass 10 to 22 | 2 | 21 (84) | [The Iron Age](Quests#the-iron-age-c1_iron_age) |
+| Compactor | `compactor` | 5 Iron Ingot, 1 Basic Logic Wafer | 5 Iron Ingot, 1 Basic Logic Wafer | Heat 3 to 7, Flux 2 to 6, Mass 13 to 29 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
 | Flux Cell Bank | `battery` | 4 Tin Ingot, 1 Basic Logic Wafer | 4 Tin Ingot, 1 Basic Logic Wafer, 4 Copper Filament | Flux 7 to 17, Aether 2 to 6, Mass 8 to 18 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Geothermal Tap | `geo_tap` | 4 Bronze Ingot, 2 Basic Logic Wafer, 1 Sunstone | 4 Bronze Ingot, 2 Basic Logic Wafer, 1 Sunstone | Heat 3 to 7, Flux 10 to 22, Aether 1 to 3, Mass 9 to 19 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
 | Grindstone Array | `pulverizer` | 4 Iron Ingot, 1 Basic Logic Wafer | 4 Iron Ingot, 1 Basic Logic Wafer, 4 Broken Slatestone | Heat 2 to 6, Flux 2 to 6, Mass 16 to 34 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
 | Helio Panel | `solar` | 2 Vitrine, 1 Basic Logic Wafer | 2 Vitrine, 1 Basic Logic Wafer, 2 Tin Ingot | Heat 1 to 3, Flux 2 to 6, Aether 1 to 3, Mass 4 to 10 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Herb Press | `herb_press` | 3 Bronze Ingot, 1 Basic Logic Wafer, 4 Plant Fiber | 3 Bronze Ingot, 1 Basic Logic Wafer, 4 Plant Fiber | Flux 6 to 14, Growth 2 to 6, Mass 6 to 14 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| 2 Launch Pad | `launch_pad` | 2 Iron Plate, 1 Spark | 2 Iron Plate, 2 Copper Filament, 1 Spark | Heat 1 to 3, Flux 4 to 10, Mass 9 to 19 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Mending Font | `font_small` | 2 Blank Runestone, 2 Vault Rations, 3 Polished Slatestone | 2 Blank Runestone, 2 Vault Rations, 3 Polished Slatestone | Flux 1 to 3, Growth 3 to 9, Aether 1 to 3, Mass 6 to 14 | 2 | 21 (84) | [First Light](Quests#first-light-c2_first_light) |
+| Mixing Vat | `mixing_vat` | 3 Bronze Ingot, 1 Basic Logic Wafer, 2 Vitrine | 3 Bronze Ingot, 1 Basic Logic Wafer, 2 Vitrine | Heat 1 to 3, Flux 6 to 14, Mass 7 to 17 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Ore Sifter | `sifter` | 4 Iron Ingot, 1 Basic Logic Wafer, 2 Copper Filament | 4 Iron Ingot, 1 Basic Logic Wafer, 2 Copper Filament | Heat 2 to 6, Flux 5 to 11, Mass 12 to 26 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Recycler | `recycler` | 4 Iron Ingot, 2 Basic Logic Wafer | 4 Iron Ingot, 2 Basic Logic Wafer | Heat 2 to 6, Flux 5 to 11, Mass 11 to 25 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Sawmill | `sawmill` | 3 Iron Ingot, 1 Basic Logic Wafer, 4 Amberwood Planks | 3 Iron Ingot, 1 Basic Logic Wafer, 4 Amberwood Planks | Heat 1 to 5, Flux 2 to 6, Growth 2 to 6, Mass 11 to 23 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Stonecutter | `stonecutter` | 3 Iron Ingot, 1 Basic Logic Wafer, 4 Slatestone Bricks | 3 Iron Ingot, 1 Basic Logic Wafer, 4 Slatestone Bricks | Heat 1 to 5, Flux 2 to 6, Mass 13 to 29 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Warding Stone | `repeller` | 2 Blank Runestone, 4 Aether Dust, 4 Bone | 2 Blank Runestone, 4 Aether Dust, 4 Bone | Aether 9 to 19, Mass 10 to 22 | 2 | 21 (84) | [First Light](Quests#first-light-c2_first_light) |
+| Water Wheel | `water_wheel` | 6 Amberwood Planks, 2 Copper Ingot, 2 Copper Filament | 6 Amberwood Planks, 2 Copper Ingot, 2 Copper Filament | Flux 6 to 14, Growth 3 to 9, Mass 7 to 17 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
+| Wind Vane | `wind_vane` | 4 Tin Ingot, 1 Basic Logic Wafer, 2 Copper Filament | 4 Tin Ingot, 1 Basic Logic Wafer, 2 Copper Filament | Flux 5 to 11, Aether 2 to 6, Mass 7 to 15 | 2 | 21 (84) | [Flux](Quests#flux-c1_dynamo) |
 | 2 Advanced Logic Wafer | `circuit_adv` | 2 Basic Logic Wafer, 2 Lumenite Dust | 2 Basic Logic Wafer, 2 Lumenite Dust, 2 Copper Filament | Flux 11 to 25, Aether 3 to 9, Mass 5 to 11 | 3 | 29 (116) | [The Lattice](Quests#the-lattice-c2_lattice) |
+| Aether Dynamo | `aether_dynamo` | 4 Lumenite Ingot, 1 Advanced Logic Wafer, 4 Aether Dust | 4 Lumenite Ingot, 1 Advanced Logic Wafer, 4 Aether Dust | Flux 12 to 26, Aether 16 to 34, Mass 5 to 13 | 3 | 29 (116) | [First Light](Quests#first-light-c2_first_light) |
+| Beacon of Delving | `beacon_mine` | 1 Advanced Logic Wafer, 6 Iron Ingot, 4 Quartzine | 1 Advanced Logic Wafer, 6 Iron Ingot, 4 Quartzine | Heat 3 to 9, Flux 7 to 15, Aether 5 to 13, Mass 18 to 40 | 3 | 29 (116) | [The Lattice](Quests#the-lattice-c2_lattice) |
+| Beacon of Gathering | `beacon_magnet` | 1 Advanced Logic Wafer, 1 Lodestone Charm, 4 Iron Ingot | 1 Advanced Logic Wafer, 1 Lodestone Charm, 4 Iron Ingot | Heat 2 to 6, Flux 4 to 10, Aether 2 to 6, Mass 11 to 23 | 3 | 29 (116) | [The Lattice](Quests#the-lattice-c2_lattice) |
+| Beacon of Haste | `beacon_speed` | 1 Advanced Logic Wafer, 3 Lumenite Ingot, 4 Spark | 1 Advanced Logic Wafer, 3 Lumenite Ingot, 4 Spark | Flux 18 to 38, Aether 6 to 14, Mass 4 to 10 | 3 | 29 (116) | [The Lattice](Quests#the-lattice-c2_lattice) |
+| Crystal Grower | `crystal_grower` | 3 Lumenite Ingot, 1 Advanced Logic Wafer, 4 Aethercite | 3 Lumenite Ingot, 1 Advanced Logic Wafer, 4 Aethercite | Flux 10 to 22, Aether 19 to 41, Mass 4 to 10 | 3 | 29 (116) | [The Lattice](Quests#the-lattice-c2_lattice) |
 | 2 Flux Capacitor Cell | `flux_cell` | 1 Fluxsteel Ingot | 1 Fluxsteel Ingot, 2 Copper Filament | Flux 6 to 14, Mass 4 to 10 | 3 | 29 (116) | [The Lattice](Quests#the-lattice-c2_lattice) |
+| Helio Array | `solar2` | 2 Helio Panel, 1 Advanced Logic Wafer | 2 Helio Panel, 1 Advanced Logic Wafer | Heat 1 to 3, Flux 8 to 18, Aether 1 to 2, Mass 1 to 5 | 3 | 29 (116) | [The Lattice](Quests#the-lattice-c2_lattice) |
 | Autocrucible | `auto_crucible` | 1 Resonance Crucible, 2 Advanced Logic Wafer | 1 Resonance Crucible, 2 Advanced Logic Wafer, 4 Fluxsteel Ingot | Heat 1 to 5, Flux 24 to 52, Aether 1 to 3, Mass 16 to 34 | 4 | 37 (148) | [Let the Machines Do It](Quests#let-the-machines-do-it-c3_automation) |
+| Beacon of Renewal | `beacon_regen` | 1 Advanced Logic Wafer, 3 Verdantine Ingot, 2 Sporepearl | 1 Advanced Logic Wafer, 3 Verdantine Ingot, 2 Sporepearl | Flux 4 to 10, Growth 19 to 41, Aether 1 to 2, Mass 6 to 14 | 4 | 37 (148) | [Verdantine](Quests#verdantine-c5_verdantine) |
+| Beacon of Warding | `beacon_armor` | 1 Advanced Logic Wafer, 3 Rimesilver Ingot, 6 Hide | 1 Advanced Logic Wafer, 3 Rimesilver Ingot, 6 Hide | Flux 10 to 22, Growth 7 to 17, Void 3 to 9, Aether 1 to 2, Mass 10 to 22 | 4 | 37 (148) | [Rimesilver](Quests#rimesilver-c4_rimesilver) |
+| Cryo Chamber | `cryo_chamber` | 3 Rimesilver Ingot, 1 Advanced Logic Wafer, 2 Frostgem | 3 Rimesilver Ingot, 1 Advanced Logic Wafer, 2 Frostgem | Flux 10 to 22, Void 7 to 17, Aether 3 to 7, Mass 6 to 14 | 4 | 37 (148) | [Rimesilver](Quests#rimesilver-c4_rimesilver) |
+| Beacon of Reach | `beacon_reach` | 1 Advanced Logic Wafer, 2 Moonsilver Ingot, 6 Aether Dust | 1 Advanced Logic Wafer, 2 Moonsilver Ingot, 6 Aether Dust | Flux 4 to 10, Aether 20 to 42, Mass 4 to 10 | 5 | 45 (180) | [Moonsilver](Quests#moonsilver-c6_moonsilver) |
+| Grand Font | `font_large` | 2 Mending Font, 2 Verdantine Ingot, 2 Sporepearl | 2 Mending Font, 2 Verdantine Ingot, 2 Sporepearl | Growth 15 to 33, Aether 5 to 11, Mass 6 to 14 | 5 | 45 (180) | [Verdantine](Quests#verdantine-c5_verdantine) |
+| Great Warding Stone | `repeller2` | 2 Warding Stone, 1 Advanced Logic Wafer, 2 Lunarite | 2 Warding Stone, 1 Advanced Logic Wafer, 2 Lunarite | Flux 4 to 10, Void 1 to 3, Aether 14 to 32, Mass 3 to 7 | 5 | 45 (180) | [Moonsilver](Quests#moonsilver-c6_moonsilver) |
+| Sky Cannon | `launch_pad_big` | 2 Launch Pad, 2 Zephyrite Ingot | 2 Launch Pad, 1 Flux Capacitor Cell, 2 Zephyrite Ingot | Flux 14 to 30, Aether 3 to 9, Mass 2 to 6 | 5 | 45 (180) | [Moonsilver](Quests#moonsilver-c6_moonsilver) |
 | 2 Stellar Logic Wafer | `circuit_elite` | 2 Advanced Logic Wafer, 2 Moonsilver Ingot | 2 Advanced Logic Wafer, 2 Moonsilver Ingot, 1 Skycore | Flux 13 to 29, Aether 10 to 22, Mass 5 to 11 | 6 | 53 (212) | [Moonsilver](Quests#moonsilver-c6_moonsilver) |
 | Tidal Reactor | `reactor` | 2 Fluxsteel Block, 2 Stellar Logic Wafer | 2 Fluxsteel Block, 2 Stellar Logic Wafer, 4 Sunstone | Heat 13 to 27, Flux 44 to 92, Aether 10 to 22, Mass 27 to 57 | 6 | 53 (212) | [Moonsilver](Quests#moonsilver-c6_moonsilver) |
+| Corona Collector | `solar3` | 2 Helio Array, 1 Stellar Logic Wafer, 1 Starcore Ingot | 2 Helio Array, 1 Stellar Logic Wafer, 1 Starcore Ingot | Heat 6 to 14, Flux 14 to 30, Aether 5 to 11, Mass 3 to 7 | 7 | 61 (244) | [Nullite](Quests#nullite-c8_nullite) |
 
 ## Tools
 

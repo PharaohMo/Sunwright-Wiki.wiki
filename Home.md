@@ -13,7 +13,7 @@ A free-to-play voxel game about saving a dying star. Travel across nine strange 
 | <img src="images/mobs/30004.png" width="64" height="64" alt="A mob"> | [Mobs](Bestiary) | 1,440 species across 9 worlds |
 | <img src="images/bosses/1000.png" width="64" height="64" alt="A boss"> | [Bosses](Bosses) | 369: 9 hand-written Wardens and 360 generated |
 | <img src="images/npcs/1.png" width="64" height="64" alt="Ori, the vault construct"> | [NPCs](NPCs) | 9 story characters and a sample of generated residents |
-| <img src="images/blocks/crucible.png" width="64" height="64" alt="The Resonance Crucible"> | [Blocks](Blocks) | 225, including every machine |
+| <img src="images/blocks/crucible.png" width="64" height="64" alt="The Resonance Crucible"> | [Blocks](Blocks) | 1,543, including every machine |
 | <img src="images/items/ingot_bronze.png" width="64" height="64" alt="A Bronze Ingot"> | [Items](Items) | Materials, food, relics and spellbooks |
 | <img src="images/items/sword_iron.png" width="64" height="64" alt="An iron blade"> | [Tools and Armor](Tools-and-Armor) | Every tool and armor piece |
 | <img src="images/cosmetics/cape_aurora.png" width="64" height="64" alt="The Aurora Train cape"> | [Cosmetics](Cosmetics) | 16, none of which affect play |

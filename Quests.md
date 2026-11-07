@@ -217,7 +217,7 @@
 | Requires | [The Iron Age](Quests#the-iron-age-c1_iron_age) |
 | Objectives | Place a Combustion Dynamo |
 | XP | 150 |
-| Unlocks formulas | Lodestone Charm, Basic Logic Wafer, Flux Conduit, Helio Panel, Flux Cell Bank, Arc Smelter, Grindstone Array, Alloy Press |
+| Unlocks formulas | Lodestone Charm, Basic Logic Wafer, Flux Conduit, Helio Panel, Flux Cell Bank, Arc Smelter, Grindstone Array, Alloy Press, Launch Pad, Sawmill, Stonecutter, Herb Press, Mixing Vat, Ore Sifter, Compactor, Recycler, Geothermal Tap, Wind Vane, Water Wheel, Biomass Burner, Item Chute, Side Chute, Sorting Gate, Vacuum Collector, Void Bin, Dispenser, Harvester |
 
 > **On completion, Ori:** There! Now conduits, logic wafers, the Arc Smelter, the Grindstone Array and the Alloy Press are all available to you. Experiment. I've put hints in your Crucible.
 
@@ -335,7 +335,7 @@
 | Requires | [A Garden in the Dark](Quests#a-garden-in-the-dark-c2_arrive) |
 | Objectives | Mine 6 Aethercite |
 | XP | 250 |
-| Unlocks formulas | Aether Dust, Blank Runestone, Blank Spellbook, Inscription Table, Aether Well, Aether Pylon, Starberry |
+| Unlocks formulas | Aether Dust, Blank Runestone, Blank Spellbook, Inscription Table, Aether Well, Aether Pylon, Starberry, Aether Dynamo, Warding Stone, Mending Font, Grow Lamp |
 
 > **On completion, Sevrin Tamm:** There. You can make Aether Dust, Runestones, Spellbooks and an Inscription Table now. Build one and start composing.
 
@@ -371,7 +371,7 @@
 | Objectives | Grind 4 Lumenite Dust |
 | XP | 300 |
 | Rewards | 4 Star Mote |
-| Unlocks formulas | Advanced Logic Wafer, Flux Capacitor Cell, Lattice Thread, Lattice Core, Lattice Drive, Lattice Terminal, Lattice Intake, Lattice Outlet, Memory Cell Mk I, Fluxsteel Ingot |
+| Unlocks formulas | Advanced Logic Wafer, Flux Capacitor Cell, Lattice Thread, Lattice Core, Lattice Drive, Lattice Terminal, Lattice Intake, Lattice Outlet, Memory Cell Mk I, Fluxsteel Ingot, Crystal Grower, Helio Array, Beacon of Haste, Beacon of Delving, Beacon of Gathering |
 
 ### Everything in One Place (c2_lattice_build)
 
@@ -478,7 +478,7 @@
 | Requires | [Fluxsteel](Quests#fluxsteel-c3_fluxsteel) |
 | Objectives | Reach level 26 |
 | XP | 500 |
-| Unlocks formulas | Autocrucible, Lattice Fabricator, Memory Cell Mk II |
+| Unlocks formulas | Autocrucible, Lattice Fabricator, Memory Cell Mk II, Drill Head |
 
 > **On completion, Ori:** Autocrucible and Fabricator unlocked. A Fabricator on your Lattice can build anything you've discovered, from raw materials, on request. Please use this power responsibly. Or don't: I'm a maintenance unit.
 
@@ -541,7 +541,7 @@
 | Requires | [Someone's Grandmother](Quests#someones-grandmother-c4_pell) |
 | Objectives | Have 16 Rimesilver Ingots |
 | XP | 500 |
-| Unlocks formulas | Rimesilver Pickaxe, Rimesilver Hatchet, Rimesilver Spade, Rimesilver Blade, Rimesilver Helm, Rimesilver Cuirass, Rimesilver Greaves, Rimesilver Boots, Memory Cell Mk III |
+| Unlocks formulas | Rimesilver Pickaxe, Rimesilver Hatchet, Rimesilver Spade, Rimesilver Blade, Rimesilver Helm, Rimesilver Cuirass, Rimesilver Greaves, Rimesilver Boots, Memory Cell Mk III, Cryo Chamber, Beacon of Warding |
 
 ### Trapped Light (c4_frostgem)
 
@@ -626,7 +626,7 @@
 | Requires | [The Failed Gardener](Quests#the-failed-gardener-c5_yarrow) |
 | Objectives | Have 16 Verdantine Ingots |
 | XP | 700 |
-| Unlocks formulas | Verdantine Pickaxe, Verdantine Hatchet, Verdantine Spade, Verdantine Blade, Verdantine Helm, Verdantine Cuirass, Verdantine Greaves, Verdantine Boots |
+| Unlocks formulas | Verdantine Pickaxe, Verdantine Hatchet, Verdantine Spade, Verdantine Blade, Verdantine Helm, Verdantine Cuirass, Verdantine Greaves, Verdantine Boots, Grand Font, Beacon of Renewal |
 
 ### Seeds of the Thing (c5_pearl)
 
@@ -711,7 +711,7 @@
 | Requires | [The Last Observer](Quests#the-last-observer-c6_tycho) |
 | Objectives | Have 20 Moonsilver Ingots |
 | XP | 900 |
-| Unlocks formulas | Moonsilver Pickaxe, Moonsilver Hatchet, Moonsilver Spade, Moonsilver Blade, Moonsilver Helm, Moonsilver Cuirass, Moonsilver Greaves, Moonsilver Boots, Stellar Logic Wafer, Tidal Reactor, Memory Cell Mk IV, Aethersteel Ingot |
+| Unlocks formulas | Moonsilver Pickaxe, Moonsilver Hatchet, Moonsilver Spade, Moonsilver Blade, Moonsilver Helm, Moonsilver Cuirass, Moonsilver Greaves, Moonsilver Boots, Stellar Logic Wafer, Tidal Reactor, Memory Cell Mk IV, Aethersteel Ingot, Sky Cannon, Great Warding Stone, Beacon of Reach |
 
 > **On completion, Tycho Vane:** Your Crucible can work with Moonsilver now. Stellar Logic Wafers. Tidal Reactors. Aethersteel. Enormous power, and you'll need all of it for what comes after this.
 
@@ -862,7 +862,7 @@
 | Requires | [A Voice](Quests#a-voice-c8_voice) |
 | Objectives | Have 24 Nullite Ingots |
 | XP | 1400 |
-| Unlocks formulas | Nullite Pickaxe, Nullite Hatchet, Nullite Spade, Nullite Blade, Nullite Helm, Nullite Cuirass, Nullite Greaves, Nullite Boots, Memory Cell Mk V |
+| Unlocks formulas | Nullite Pickaxe, Nullite Hatchet, Nullite Spade, Nullite Blade, Nullite Helm, Nullite Cuirass, Nullite Greaves, Nullite Boots, Memory Cell Mk V, Corona Collector |
 
 > **On completion, Ori:** Nullite tools. Your blade cuts now by removing what it touches. Careful where you point it.
 

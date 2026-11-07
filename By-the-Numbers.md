@@ -18,29 +18,32 @@ Rim worlds have no upper limit. See [Worlds](Worlds#rim-worlds).
 
 | What | Count |
 |---|---|
-| Blocks (including air) | 226 |
-| Items (excluding the empty slot) | 426 |
-| Items of kind Material | 86 |
-| Items of kind Block | 220 |
+| Blocks you can place | 1537 |
+| Blocks added by the catalog | 1318 |
+| Extra states (an open door, a ripe crop, a stair turned another way) | 1912 |
+| Items (excluding the empty slot) | 1836 |
+| Items of kind Material | 106 |
+| Items of kind Block | 1538 |
 | Items of kind Tool | 44 |
 | Items of kind Armor | 36 |
-| Items of kind Food | 5 |
+| Items of kind Food | 77 |
 | Items of kind Tome | 2 |
 | Items of kind Cell | 5 |
 | Items of kind Key | 20 |
 | Items of kind Relic | 8 |
 | Metals and alloys | 14 |
 | Tool materials | 11 |
-| Procedural textures | 479 |
+| Procedural textures | 1861 |
+| Inventory pictures of shaped blocks | 791 |
 
 ## Crafting
 
 | What | Count |
 |---|---|
-| Crucible formulas | 160 |
-| Different items those formulas make | 128 |
-| Hand Assembly recipes | 142 |
-| Machine recipes | 107 |
+| Crucible formulas | 201 |
+| Different items those formulas make | 169 |
+| Hand Assembly recipes | 1339 |
+| Machine recipes | 435 |
 | Spell combinations (Form x Effect x Augment) | 180 |
 
 ## Story and progression

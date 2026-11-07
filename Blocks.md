@@ -2,6 +2,28 @@
 
 Every block in the game. Mining time is `hardness * 1.05 / tool speed / (1 + mining perk bonus)`, and "Unbreakable" blocks can't be mined. **Needs tier** is the tool tier needed to get a drop. Without it a block takes 2.5x as long and drops nothing. Blocks that want a pick take a further 3x as long without one.
 
+[Building and Blocks](Building-and-Blocks) explains what they do in play. Blocks that can face different ways or switch on and off count once here.
+
+## Block families
+
+Most of the game's blocks are in these families, each with its own page.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Family | Blocks | What's in it |
+|---|---|---|---|
+| <a href="images/blocks/thornmere_panel.png"><img src="images/blocks/thornmere_panel.png" width="64" height="64" alt="Masonry"></a> | [Masonry](Blocks-Masonry) | 144 | Cut and carved stone, built differently on each world. |
+| <a href="images/blocks/thornmere_cut4_stairs.png"><img src="images/blocks/thornmere_cut4_stairs.png" width="64" height="64" alt="Shaped Stone"></a> | [Shaped Stone](Blocks-Shaped-Stone) | 270 | Stairs, slabs and walls with real half-height collision. |
+| <a href="images/blocks/thornmere2_planks.png"><img src="images/blocks/thornmere2_planks.png" width="64" height="64" alt="Woodwork"></a> | [Woodwork](Blocks-Woodwork) | 225 | Planks, doors, hatches, ladders, fences, gates, furniture and storage, in each world's two woods. |
+| <a href="images/blocks/moonsilver_plating.png"><img src="images/blocks/moonsilver_plating.png" width="64" height="64" alt="Metalwork"></a> | [Metalwork](Blocks-Metalwork) | 168 | Plating, bars, catwalks, lanterns, chains, doors, strongboxes, Flux banks and anvils, in all 14 metals. |
+| <a href="images/blocks/aetherreach_geode.png"><img src="images/blocks/aetherreach_geode.png" width="64" height="64" alt="Terrain"></a> | [Terrain](Blocks-Terrain) | 108 | Natural rock, gravel, clay, mud, fossils, geodes and mineral seams. |
+| <a href="images/blocks/wild_37.png"><img src="images/blocks/wild_37.png" width="64" height="64" alt="Flora"></a> | [Flora](Blocks-Flora) | 75 | Wild plants, climbing vines and saplings. |
+| <a href="images/blocks/crop_13.png"><img src="images/blocks/crop_13.png" width="64" height="64" alt="Farming"></a> | [Farming](Blocks-Farming) | 45 | Tilled soil and crops, which grow in stages and are harvested by clicking. |
+| <a href="images/blocks/thornmere_sconce.png"><img src="images/blocks/thornmere_sconce.png" width="64" height="64" alt="Lights"></a> | [Lights](Blocks-Lights) | 45 | Braziers, hanging lamps, sconces, light panels and lamp posts. |
+| <a href="images/blocks/thornmere_statue0.png"><img src="images/blocks/thornmere_statue0.png" width="64" height="64" alt="Home"></a> | [Home](Blocks-Home) | 126 | Beds, rugs, banners, tapestries, statues, urns, planters and pedestals, which all add comfort. |
+| <a href="images/blocks/launch_pad.png"><img src="images/blocks/launch_pad.png" width="64" height="64" alt="Surfaces"></a> | [Surfaces](Blocks-Surfaces) | 49 | Roads, ice, belts, spring pads, fans, wards, spikes, telepads, lifts and other things that act on you. |
+| <a href="images/blocks/aether_dynamo.png"><img src="images/blocks/aether_dynamo.png" width="64" height="64" alt="Machines"></a> | [Machines](Blocks-Machines) | 32 | Process machines, generators, conduits, wards, fonts and beacons. |
+| <a href="images/blocks/dispenser.png"><img src="images/blocks/dispenser.png" width="64" height="64" alt="Logistics"></a> | [Logistics](Blocks-Logistics) | 10 | Chutes, sorters, collectors, drills and farm automation. |
+| <a href="images/blocks/sensor_motion.png"><img src="images/blocks/sensor_motion.png" width="64" height="64" alt="Logic"></a> | [Logic](Blocks-Logic) | 21 | Signal Thread, switches, sensors, clocks and gates. |
+
 ## Natural and common blocks
 
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Block | Key | Hardness | Tool | Needs tier | Light | Drops | Traits (as an item) |

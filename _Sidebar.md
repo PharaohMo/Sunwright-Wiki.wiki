@@ -8,6 +8,7 @@
 
 **Systems**
 - [Resonance Crucible](Resonance-Crucible)
+- [Building and Blocks](Building-and-Blocks)
 - [Machines and Power](Machines-and-Power)
 - [Lattice Storage](Lattice-Storage)
 - [Magic and Spells](Magic-and-Spells)
@@ -26,6 +27,11 @@
 - [Materials and Traits](Materials-and-Traits)
 - [Tools and Armor](Tools-and-Armor)
 - [Blocks](Blocks)
+- [Masonry](Blocks-Masonry), [Shaped Stone](Blocks-Shaped-Stone)
+- [Woodwork](Blocks-Woodwork), [Metalwork](Blocks-Metalwork)
+- [Terrain](Blocks-Terrain), [Flora](Blocks-Flora), [Farming](Blocks-Farming)
+- [Lights](Blocks-Lights), [Home](Blocks-Home), [Surfaces](Blocks-Surfaces)
+- [Machines](Blocks-Machines), [Logistics](Blocks-Logistics), [Logic](Blocks-Logic)
 - [Items](Items)
 - [Bosses](Bosses)
 - [NPCs](NPCs)
