@@ -65,6 +65,8 @@ Rim worlds have no upper limit. See [Worlds](Worlds#rim-worlds).
 | Neutral species | 234 |
 | Hostile species | 1008 |
 | Body plans in use | 14 |
+| Creature families | 84 |
+| Skin patterns | 34 |
 | Attack styles in use by mobs | 9 |
 | Bosses | 369 |
 | Hand-written Wardens | 9 |

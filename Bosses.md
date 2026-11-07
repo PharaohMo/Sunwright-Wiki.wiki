@@ -22,7 +22,7 @@ Each Warden waits at an altar in an arena 320 to 460 blocks from the world's arr
 
 <a href="images/bosses/1000.png"><img src="images/bosses/1000.png" width="192" height="192" alt="Maren Oakheart"></a>
 
-*Warden of Aurelle.* Moves in order: Slam, Roots, Summon, Charge. Summons: Tawny Stalker.
+*Warden of Aurelle.* Moves in order: Slam, Roots, Summon, Charge. Summons: Tawny Shambler.
 
 Drops: 1 Star-Shard of Aurelle, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge, plus the boss loot table.
 
@@ -34,7 +34,7 @@ Drops: 1 Star-Shard of Aurelle, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge, pl
 
 <a href="images/bosses/1001.png"><img src="images/bosses/1001.png" width="192" height="192" alt="The Lamplighter"></a>
 
-*Warden of the Underlight.* Moves in order: Nova, Blink, Fan, Summon. Summons: Violet Stalker.
+*Warden of the Underlight.* Moves in order: Nova, Blink, Fan, Summon. Summons: Violet Warden.
 
 Drops: 1 Star-Shard of The Underlight, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge, plus the boss loot table.
 
@@ -46,7 +46,7 @@ Drops: 1 Star-Shard of The Underlight, 8 to 16 Star Mote, 1 to 3 Sigil of Challe
 
 <a href="images/bosses/1002.png"><img src="images/bosses/1002.png" width="192" height="192" alt="Korrun Slagfather"></a>
 
-*Warden of Cindral.* Moves in order: Slam, Meteor, Charge, Rage. Summons: Scorch Stalker.
+*Warden of Cindral.* Moves in order: Slam, Meteor, Charge, Rage. Summons: Scorch Skirmisher.
 
 Drops: 1 Star-Shard of Cindral, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge, plus the boss loot table.
 
@@ -70,7 +70,7 @@ Drops: 1 Star-Shard of Glacis, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge, plu
 
 <a href="images/bosses/1004.png"><img src="images/bosses/1004.png" width="192" height="192" alt="Mother Canker"></a>
 
-*Warden of Thornmere.* Moves in order: Summon, Roots, Barrage, Nova. Summons: Thorn Stalker.
+*Warden of Thornmere.* Moves in order: Summon, Roots, Barrage, Nova. Summons: Thorn Husk.
 
 Drops: 1 Star-Shard of Thornmere, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge, plus the boss loot table.
 
@@ -82,7 +82,7 @@ Drops: 1 Star-Shard of Thornmere, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge, 
 
 <a href="images/bosses/1005.png"><img src="images/bosses/1005.png" width="192" height="192" alt="The Quiet Astronomer"></a>
 
-*Warden of Vael.* Moves in order: Barrage, Blink, Lance, Meteor. Summons: Lunar Stalker.
+*Warden of Vael.* Moves in order: Barrage, Blink, Lance, Meteor. Summons: Lunar Raider.
 
 Drops: 1 Star-Shard of Vael, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge, plus the boss loot table.
 
@@ -94,7 +94,7 @@ Drops: 1 Star-Shard of Vael, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge, plus 
 
 <a href="images/bosses/1006.png"><img src="images/bosses/1006.png" width="192" height="192" alt="Zephyrine Vault-Keeper"></a>
 
-*Warden of Aetherreach.* Moves in order: Charge, Vortex, Fan, Blink. Summons: Zephyr Stalker.
+*Warden of Aetherreach.* Moves in order: Charge, Vortex, Fan, Blink. Summons: Zephyr Shambler.
 
 Drops: 1 Star-Shard of Aetherreach, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge, plus the boss loot table.
 
@@ -106,7 +106,7 @@ Drops: 1 Star-Shard of Aetherreach, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge
 
 <a href="images/bosses/1007.png"><img src="images/bosses/1007.png" width="192" height="192" alt="The Erased"></a>
 
-*Warden of the Hollow.* Moves in order: Vortex, Nova, Blink, Summon, Rage. Summons: Hollow Stalker.
+*Warden of the Hollow.* Moves in order: Vortex, Nova, Blink, Summon, Rage. Summons: Hollow Warden.
 
 Drops: 1 Star-Shard of The Hollow, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge, plus the boss loot table.
 
@@ -118,7 +118,7 @@ Drops: 1 Star-Shard of The Hollow, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge,
 
 <a href="images/bosses/1008.png"><img src="images/bosses/1008.png" width="192" height="192" alt="Solenne"></a>
 
-*The Last Wright, Warden of the Heart.* Moves in order: Meteor, Nova, Lance, Slam, Summon, Rage. Summons: Dawn Stalker.
+*The Last Wright, Warden of the Heart.* Moves in order: Meteor, Nova, Lance, Slam, Summon, Rage. Summons: Dawn Skirmisher.
 
 Drops: 1 Star-Shard of Solace Heart, 8 to 16 Star Mote, 1 to 3 Sigil of Challenge, plus the boss loot table.
 

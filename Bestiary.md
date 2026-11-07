@@ -18,34 +18,39 @@
 
 ## Body plans
 
-| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Body plan | Species | Movement | Attack styles it can roll |
-|---|---|---|---|---|
-| <a href="images/mobs/10000.png"><img src="images/mobs/10000.png" width="64" height="64" alt="Amber Stalker"></a> | Biped | 144 | Walk | Melee, Ranged |
-| <a href="images/mobs/10008.png"><img src="images/mobs/10008.png" width="64" height="64" alt="Amber Hound"></a> | Quadruped | 144 | Walk | Melee |
-| <a href="images/mobs/10016.png"><img src="images/mobs/10016.png" width="64" height="64" alt="Amber Crawler"></a> | Spider | 144 | Walk | Melee |
-| <a href="images/mobs/10024.png"><img src="images/mobs/10024.png" width="64" height="64" alt="Amber Serpent"></a> | Serpent | 144 | Walk | Melee, Ranged |
-| <a href="images/mobs/10032.png"><img src="images/mobs/10032.png" width="64" height="64" alt="Amber Jelly"></a> | Floater | 144 | Float | Ranged, Spread |
-| <a href="images/mobs/10040.png"><img src="images/mobs/10040.png" width="64" height="64" alt="Amber Kestrel"></a> | Flyer | 144 | Fly | Charge, Ranged |
-| <a href="images/mobs/10048.png"><img src="images/mobs/10048.png" width="64" height="64" alt="Amber Ooze"></a> | Slime | 72 | Hop | Melee, Explode |
-| <a href="images/mobs/10056.png"><img src="images/mobs/10056.png" width="64" height="64" alt="Amber Golem"></a> | Golem | 72 | Walk | Melee, Lob |
-| <a href="images/mobs/10064.png"><img src="images/mobs/10064.png" width="64" height="64" alt="Amber Beetle"></a> | Beetle | 72 | Walk | Melee, Charge |
-| <a href="images/mobs/10072.png"><img src="images/mobs/10072.png" width="64" height="64" alt="Amber Hopper"></a> | Hopper | 72 | Hop | Leap |
-| <a href="images/mobs/10080.png"><img src="images/mobs/10080.png" width="64" height="64" alt="Amber Treant"></a> | Treant | 72 | Walk | Melee, Summon |
-| <a href="images/mobs/10088.png"><img src="images/mobs/10088.png" width="64" height="64" alt="Amber Wisp"></a> | Wisp | 72 | Float | Ranged, Spread, Aura |
-| <a href="images/mobs/10096.png"><img src="images/mobs/10096.png" width="64" height="64" alt="Amber Crab"></a> | Crab | 72 | Walk | Melee, Charge |
-| <a href="images/mobs/10104.png"><img src="images/mobs/10104.png" width="64" height="64" alt="Amber Drake"></a> | Drake | 72 | Walk | Charge, Spread |
+A body plan decides how a creature moves and fights. Each plan has six families, which decide what it looks like.
+
+| &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Body plan | Families | Species | Movement | Attack styles it can roll |
+|---|---|---|---|---|---|
+| <a href="images/mobs/10000.png"><img src="images/mobs/10000.png" width="64" height="64" alt="Amber Stalker"></a> | Biped | Husk, Raider, Shambler, Skirmisher, Stalker, Warden | 144 | Walk | Melee, Ranged |
+| <a href="images/mobs/10008.png"><img src="images/mobs/10008.png" width="64" height="64" alt="Amber Hound"></a> | Quadruped | Boar, Grazer, Hound, Lynx, Prowler, Ram | 144 | Walk | Melee |
+| <a href="images/mobs/10016.png"><img src="images/mobs/10016.png" width="64" height="64" alt="Amber Crawler"></a> | Spider | Crawler, Lurker, Scrabbler, Skitter, Tickling, Weaver | 144 | Walk | Melee |
+| <a href="images/mobs/10024.png"><img src="images/mobs/10024.png" width="64" height="64" alt="Amber Serpent"></a> | Serpent | Coil, Eel, Lasher, Serpent, Sidewinder, Wyrmling | 144 | Walk | Melee, Ranged |
+| <a href="images/mobs/10032.png"><img src="images/mobs/10032.png" width="64" height="64" alt="Amber Jelly"></a> | Floater | Bladder, Drifter, Gasbag, Jelly, Lantern, Medusa | 144 | Float | Ranged, Spread |
+| <a href="images/mobs/10040.png"><img src="images/mobs/10040.png" width="64" height="64" alt="Amber Kestrel"></a> | Flyer | Bat, Glider, Kestrel, Moth, Shrike, Vulture | 144 | Fly | Charge, Ranged |
+| <a href="images/mobs/10048.png"><img src="images/mobs/10048.png" width="64" height="64" alt="Amber Ooze"></a> | Slime | Blob, Gel, Glob, Mass, Ooze, Slick | 72 | Hop | Melee, Explode |
+| <a href="images/mobs/10056.png"><img src="images/mobs/10056.png" width="64" height="64" alt="Amber Golem"></a> | Golem | Bulwark, Construct, Golem, Monolith, Sentinel, Titan-Spawn | 72 | Walk | Melee, Lob |
+| <a href="images/mobs/10064.png"><img src="images/mobs/10064.png" width="64" height="64" alt="Amber Beetle"></a> | Beetle | Beetle, Borer, Carapace, Mite, Scarab, Weevil | 72 | Walk | Melee, Charge |
+| <a href="images/mobs/10072.png"><img src="images/mobs/10072.png" width="64" height="64" alt="Amber Hopper"></a> | Hopper | Bounder, Hopper, Kit, Leaper, Springer, Toad | 72 | Hop | Leap |
+| <a href="images/mobs/10080.png"><img src="images/mobs/10080.png" width="64" height="64" alt="Amber Treant"></a> | Treant | Bramble, Rootling, Sapling, Stump, Thicket, Treant | 72 | Walk | Melee, Summon |
+| <a href="images/mobs/10088.png"><img src="images/mobs/10088.png" width="64" height="64" alt="Amber Wisp"></a> | Wisp | Flicker, Mote, Shade, Spark, Sprite, Wisp | 72 | Float | Ranged, Spread, Aura |
+| <a href="images/mobs/10096.png"><img src="images/mobs/10096.png" width="64" height="64" alt="Amber Crab"></a> | Crab | Clawling, Crab, Pincer, Reefer, Scuttler, Shellback | 72 | Walk | Melee, Charge |
+| <a href="images/mobs/10104.png"><img src="images/mobs/10104.png" width="64" height="64" alt="Amber Drake"></a> | Drake | Basilisk, Drake, Hatchling, Raptor, Saurian, Wyvern | 72 | Walk | Charge, Spread |
 
 ## How a species is built
 
 - **Id:** `(world + 1) * 10000 + index`, with an index from 0 to 159. These are the numbers the `/mob` command takes.
-- **Name:** a world word, a noun from the body plan and, for later rows, a suffix such as Elder or Alpha. Names are unique within a world.
+- **Name:** a world word and the species' family. Names are unique within a world.
 - **Level:** starts at `(tier - 1) * 12 + 1` for the world and rises by up to 13 with the index.
 - **Health:** `(6 + level * 3.4) * size`, then x1.6 for Golems and x0.7 for Wisps.
 - **Damage:** `1.5 + level * 0.5`.
 - **XP:** `4 + level * 2.2`.
 - **Mood:** by the last digit of the index, 0 and 1 are Passive, 2 is Neutral and the rest are Hostile. Slimes, Spiders, Golems and Wisps are never Passive.
 - **Night-only:** half of the hostile species on worlds with a normal day and no hazard.
-- **Colors and proportions:** seeded from the id, using the world's palette.
+- **Body:** each of the 84 families has its own design and several body forms. On top of that, a species gets its own build (long or squat, front-heavy or hunched), one or two large features such as extra heads, a sail or a shell, and whatever its world grows: ice on Glacis, magma plates on Cindral, floating shards in the Hollow.
+- **Skin:** every species has its own painted texture, including its face and any wing, shell or fin markings, using colors chosen for its world.
+- **Face:** peaceful species have gentle eyes and no fangs. Hostile species are more likely to have glowing eyes and bared teeth.
+- **Looks and stats:** a species' family, build and skin don't affect its stats. The size in the health formula is rolled separately, though it also scales the body.
 
 ## Drops
 
