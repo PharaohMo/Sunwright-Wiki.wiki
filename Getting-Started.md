@@ -10,7 +10,7 @@ There's no public download yet. The game is in early development, and this wiki 
 |---|---|
 | New Journey | Name a new world. It gets a random seed |
 | Continue Journey | Pick a saved world |
-| Join a Server | Connect to `host` or `host:port`. See [Multiplayer and Hosting](Multiplayer-and-Hosting) |
+| Join a Friend | Join a Steam friend's world, or connect to `host` or `host:port`. See [Multiplayer and Hosting](Multiplayer-and-Hosting) |
 | Cosmetics | Choose your look. See [Cosmetics](Cosmetics) |
 | Options | Player name, view distance, field of view and mouse sensitivity |
 

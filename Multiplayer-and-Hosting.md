@@ -2,19 +2,33 @@
 
 **There's no central server, and you don't need to run one for players.** Solo play runs on the player's own PC. For co-op, the host's PC is the server. Players can also run the free dedicated server program.
 
-> **Each player needs their own name,** because characters are saved by name. Set yours in **Options**. New installs get a name of their own, but a save from an older version may still say "Traveller". If someone with your name is already in the world, you're told so and can't join until one of you changes it.
+> **Each player needs their own name,** because characters are saved by name. Set yours in **Options**. A new install that runs through Steam starts with your Steam name, and one without Steam gets a made-up name of its own. If someone with your name is already in the world, you're told so and can't join until one of you changes it.
 
-Both ways of hosting currently use direct connections over UDP, so **the host must forward UDP port 27516** on their router. Steam invites, which won't need that, aren't integrated yet.
+There are two ways to connect:
 
-> Multiplayer has only been tested on one PC so far, over localhost. It hasn't been tried between two PCs or across the internet.
+| Way | Used when | Port forwarding |
+|---|---|---|
+| Through Steam | The game is running through Steam | None. Steam connects you, through Valve's relay servers when needed |
+| Direct | Steam isn't running, and always for the dedicated server | The host forwards UDP port 27516 |
 
-## Open your world to friends
+> Playing through Steam has been tested on one PC, including a world joined over a real Steam connection, but not yet between two PCs on different Steam accounts. Direct connections have also only been tried on one PC.
+
+## Open your world to friends through Steam
 
 1. Start or continue your world.
-2. Press Esc, then choose **Open World to Friends**.
-3. Friends choose **Join a Server** and enter your public IP address, or `address:port` if you use another port.
+2. Press Esc, then choose **Open World to Friends**. Once the world is open, that button becomes **Invite Friends**.
+3. Choose **Invite Friends** to pick friends in Steam's invite window. A friend who accepts joins straight in, and Steam starts the game for them first if it isn't running.
 
-Up to 8 players can join. If it doesn't connect within 15 seconds, the game suggests checking the address and the port forwarding.
+Friends can also join without an invite:
+
+- In the game, **Join a Friend** on the main menu lists Steam friends who are in a world. Choose one to join.
+- In Steam, **Join Game** on a friend who's hosting works too.
+
+Only your Steam friends can find the world. Up to 8 players can join. If joining takes more than 25 seconds, the game says so.
+
+## Direct connections
+
+Without Steam, **Open World to Friends** opens UDP port 27516 instead. Forward that port on your router, then friends choose **Join a Friend** and enter your public IP address, or `address:port` if you use another port. If it doesn't connect within 15 seconds, the game suggests checking the address and the port forwarding.
 
 ## Dedicated server
 
